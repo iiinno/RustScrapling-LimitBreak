@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "docs-rs",
+  "domain_pattern": "docs.rs",
+  "preferred_tier": "http",
+  "headers": {
+    "Accept": "text/html,application/xhtml+xml"
+  },
+  "extract_selectors": {
+    "title": "h1.fqn",
+    "content": "section#main-content"
+  }
+}
