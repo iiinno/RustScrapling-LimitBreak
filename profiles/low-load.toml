@@ -1,0 +1,7 @@
+# 低負荷プロファイル
+concurrency = 2
+delay_ms = 1000
+obey_robots = true
+auto_throttle = true
+circuit_breaker_threshold = 2
+circuit_breaker_cooldown_ms = 120000
