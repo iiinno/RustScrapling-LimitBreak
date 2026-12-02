@@ -1,0 +1,7 @@
+# 速度優先プロファイル
+concurrency = 16
+delay_ms = 0
+obey_robots = false
+auto_throttle = false
+circuit_breaker_threshold = 3
+circuit_breaker_cooldown_ms = 10000
