@@ -1,9 +1,11 @@
 {
-  "schema_version": 1,
+  "contract_version": 1,
   "id": "challenge-solver-hook",
   "kind": "provider",
-  "version": "0.1.0",
-  "entry": "rustscrapling-challenge-hook",
+  "version": "0.2.0",
+  "entry": "python3 providers/challenge_hook.py",
   "domain_patterns": ["*"],
-  "enabled": false
+  "capabilities": ["challenge_hook"],
+  "enabled": false,
+  "timeout_ms": 30000
 }

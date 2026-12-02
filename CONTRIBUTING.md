@@ -1,11 +1,11 @@
 # Contributing to RustScrapling-LimitBreak
 
-## 新規プレイブックの追加と検証手順
+## 新規プレイブックの追加手順
+1. `playbooks/<site>.playbook.json` を `contract_version: 1` 形式で作成します（`id`, `domain_pattern`, `preferred_tier`, `wait_selector`, `headers`, `extract_selectors`）。
+2. 対象サイトに対して `rustscrapling auto <URL>` または `rustscrapling select` で抽出が成立することを確認します。
+3. `python3 scripts/verify_plugins.py` を実行し、全スキーマ検証およびプラグイン実行テストが通ることを確認してから PR を作成してください。
 
-1. `playbooks/<site-name>.playbook.json` を `schema_version = 1` で作成します。
-2. 秘密情報（API キー、Cookie 生値、パスワード）は絶対にリポジトリに含めないでください。環境変数または本体の `LocalVault` を参照してください。
-3. ローカルで契約検証を実行します:
-   ```bash
-   python3 scripts/verify_plugins.py
-   ```
-4. 対象サイトでの実取得テストを行う場合は、`rustscrapling` バイナリを用いて再現確認した上で PR を作成してください。
+## 新規プロバイダー／セッションプラグインの追加手順
+1. `<dir>/<name>.plugin.json`（`contract_version: 1`）と実行可能スクリプトを追加します。
+2. 標準入力から `{"contract_version":1,"action":"...","payload":{...}}` を受け取り、標準出力へ `{"contract_version":1,"ok":true,"data":{...}}` を返す契約を実装します。
+3. 資格情報や API キーをリポジトリにハードコードしないでください。

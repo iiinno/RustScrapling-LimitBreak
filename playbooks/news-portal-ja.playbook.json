@@ -1,14 +1,9 @@
 {
-  "schema_version": 1,
+  "contract_version": 1,
   "id": "news-portal-ja",
-  "domain_pattern": "news.example.jp",
+  "domain_pattern": "*.news.example.jp",
   "preferred_tier": "auto",
   "wait_selector": "article",
-  "headers": {
-    "Accept-Language": "ja-JP,ja;q=0.9"
-  },
-  "extract_selectors": {
-    "headline": "article h1",
-    "body": "article"
-  }
+  "headers": {"Accept-Language": "ja-JP,ja;q=0.9"},
+  "extract_selectors": {"headline": "article h1", "body": "article"}
 }

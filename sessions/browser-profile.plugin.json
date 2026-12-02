@@ -1,9 +1,11 @@
 {
-  "schema_version": 1,
+  "contract_version": 1,
   "id": "local-browser-profile",
   "kind": "session",
-  "version": "0.1.0",
-  "entry": "sessions/session_handoff_example.json",
+  "version": "0.2.0",
+  "entry": "python3 sessions/browser_profile_import.py",
   "domain_patterns": ["*"],
-  "enabled": true
+  "capabilities": ["export_handoff"],
+  "enabled": true,
+  "timeout_ms": 5000
 }
